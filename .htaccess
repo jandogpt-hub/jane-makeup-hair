@@ -5,6 +5,9 @@
     RewriteEngine On
     RewriteBase /
 
+    # Rewrite sitemap.xml to sitemap.php
+    RewriteRule ^sitemap\.xml$ sitemap.php [L]
+
     # Remove .php extension from URLs (301 redirect)
     RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s([^.]+)\.php [NC]
     RewriteCond %{REQUEST_METHOD} !POST [NC]

@@ -1,0 +1,13 @@
+# Jane Makeup & Hair — robots.txt
+# Tell search engines where to find the sitemap and which folders to crawl
+
+User-agent: *
+Allow: /
+
+# Exclude internal folders & handler scripts
+Disallow: /includes/
+Disallow: /submissions/
+Disallow: /process-contact.php
+
+# Sitemap location
+Sitemap: https://janemakeuphair.com/sitemap.xml
