@@ -89,7 +89,7 @@ $headers = implode("\r\n", [
     "Content-Type: text/plain; charset=UTF-8",
 ]);
 
-mail(FORM_RECIPIENT, $subject, $body, $headers);
+@mail(FORM_RECIPIENT, $subject, $body, $headers);
 
 header('Location: /thank-you');
 exit;

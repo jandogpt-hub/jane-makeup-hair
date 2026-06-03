@@ -24,6 +24,9 @@ define('SITE_TAGLINE', 'Red Carpet Beauty, Anywhere You Are');
 define('SITE_PHONE',   '(323) 593-1246');
 define('SITE_EMAIL',   'makeupjaneusa@gmail.com');
 define('SITE_URL',     'https://janemakeuphair.com');
+define('SITE_GTM_ID',  'GTM-W5XDHFJ7'); // Enter your GTM-XXXXXXX container ID here
+
+
 
 // Business Info for LocalBusiness Schema
 define('BUSINESS_ADDRESS', '6028 Lindenhurst Ave, Los Angeles, CA 90036');

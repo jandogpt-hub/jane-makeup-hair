@@ -9,6 +9,15 @@ include_once __DIR__ . '/config.php';
 <!DOCTYPE html>
 <html class="dark scroll-smooth" lang="en">
 <head>
+    <?php if (defined('SITE_GTM_ID') && !empty(SITE_GTM_ID)): ?>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','<?php echo SITE_GTM_ID; ?>');</script>
+    <!-- End Google Tag Manager -->
+    <?php endif; ?>
     <meta charset="utf-8"/>
     <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 
@@ -145,6 +154,12 @@ include_once __DIR__ . '/config.php';
     </style>
 </head>
 <body class="bg-background-dark text-white selection:bg-primary selection:text-white overflow-x-hidden">
+    <?php if (defined('SITE_GTM_ID') && !empty(SITE_GTM_ID)): ?>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=<?php echo SITE_GTM_ID; ?>"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <?php endif; ?>
     <div class="grain-overlay"></div>
 
     <!-- Navigation (Inspired by DT Painter UX Framework) -->
