@@ -31,7 +31,7 @@ require_once __DIR__ . '/includes/header.php';
                 
                 <p class="text-white/70 mb-8 text-center">Jane responds to all inquiries within 24 hours.</p>
 
-                <form id="booking-form" action="/contact.php" method="POST" class="space-y-6" novalidate>
+                <form id="booking-form" action="/process-contact.php" method="POST" class="space-y-6" novalidate>
                     
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div class="flex flex-col gap-2">
